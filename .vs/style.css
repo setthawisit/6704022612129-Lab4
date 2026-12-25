@@ -1,0 +1,33 @@
+body {
+  background-color: #2E8B57;
+}
+h1 {
+  color: white;
+  text-align: center;
+  font-size: 40px;
+}
+.name {
+  color: cyan;
+  text-align: center;
+  font-size: 24px;
+}
+#title {
+  color: darkblue;
+}
+img {
+  border: 10px solid rgb(123, 169, 255);
+  border-radius: 15px;
+  padding: 20px;
+  /*margin: 20px;*/
+  box-shadow: 5px 5px 10px rgb(0, 0, 0);
+  background-color: white;
+  width: 150px;
+  height: auto;
+  display: block;
+  margin: auto;
+
+}
+img:hover {
+  border-color: rgb(255, 165, 48);
+  transform: scale(1.1);
+}
